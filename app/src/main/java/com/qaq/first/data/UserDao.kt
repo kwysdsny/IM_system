@@ -8,10 +8,19 @@ import androidx.room.Query
 interface UserDao {
     @Insert
     suspend fun insertUser(user: User)
+    
+    @Insert
+    suspend fun insertAllUsers(users: List<User>)
 
     @Query("SELECT * FROM users WHERE username = :username AND password = :password")
     suspend fun getUserByUsernameAndPassword(username: String, password: String): User?
 
     @Query("SELECT * FROM users WHERE username = :username")
     suspend fun getUserByUsername(username: String): User?
+    
+    @Query("DELETE FROM users")
+    suspend fun deleteAllUsers()
+    
+    @Query("SELECT * FROM users")
+    suspend fun getAllUsers(): List<User>
 }
