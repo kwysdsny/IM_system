@@ -273,7 +273,7 @@ im-backend/src/main/java/com/qaq/im/
 1. Fork 此仓库：访问 [Gitee 仓库地址](https://gitee.com/kwysdsny/android_first.git) 并 Fork 项目
 2. 克隆您的 Fork 到本地：
    ```bash
-   git clone https://gitee.com/your_username/android_first.git
+   git clone https://gitee.com/kwysdsny/android_first.git
    ```
 3. 创建功能分支：
    ```bash
